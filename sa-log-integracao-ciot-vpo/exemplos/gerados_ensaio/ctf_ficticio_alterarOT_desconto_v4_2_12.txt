@@ -1,0 +1,5 @@
+0000;TOKENHMG2026SALOGNDDCARG;4.2.12
+1000;11444777000161;Desconto por avaria parcial de sacaria na entrega
+1100;285477890347;7396
+5000;Saldo
+5400;Avaria Sacaria;150.00;Desconto comercial referente a 3 sacas avariadas na entrega;1;2774.00

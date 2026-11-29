@@ -1,0 +1,205 @@
+<loteOT_envio
+  xmlns="http://www.nddigital.com.br/nddcargo"
+  versao="4.2.12.0"
+  token="123456789012345678901234"
+  tms="Nome TMS ou sistema"
+>
+  <operacoes>
+    <OT>
+      <infOT
+        ID="c4d5e6f7-a8b9-40c1-2d3e-4f5a6b7c8d9e"
+        gerPgtoFin="6"
+        impAuto="2"
+      >
+        <!-- gerPgtoFin=6: PIX via NDD Cargo — condutores obrigatórios (RN-05) -->
+        <ide>
+          <cnpj>12345678000195</cnpj>
+          <numero>000024</numero>
+          <serie>001</serie>
+          <ptEmissor>Matriz SP</ptEmissor>
+          <dtInicio>2026-05-22</dtInicio>
+          <dtFim>2026-05-23</dtFim>
+        </ide>
+        <carga>
+          <lotacao>
+            <codigoSH>4901</codigoSH>
+            <codigoTipoCarga>1</codigoTipoCarga>
+            <quantidade>2000.00</quantidade>
+            <indAltoDesempenho>0</indAltoDesempenho>
+            <indRetornoVazio>0</indRetornoVazio>
+            <composicaoVeicular>0</composicaoVeicular>
+            <remetente>
+              <cnpj>12345678000195</cnpj>
+              <nome>EMPRESA ABC TRANSPORTES LTDA</nome>
+              <endereco>
+                <UF>SP</UF>
+                <codigoMunicipio>3550308</codigoMunicipio>
+                <bairro>VILA OLIMPIA</bairro>
+                <logradouro>AV DAS NACOES UNIDAS</logradouro>
+                <numero>1000</numero>
+                <CEP>04578000</CEP>
+              </endereco>
+            </remetente>
+            <destinatario>
+              <cnpj>98765432000199</cnpj>
+              <nome>EMPRESA DESTINO COMERCIO SA</nome>
+              <endereco>
+                <UF>MG</UF>
+                <codigoMunicipio>3106200</codigoMunicipio>
+                <bairro>SAVASSI</bairro>
+                <logradouro>RUA PERNAMBUCO</logradouro>
+                <numero>200</numero>
+                <CEP>30130150</CEP>
+              </endereco>
+            </destinatario>
+          </lotacao>
+          <proprietarioCarga>1</proprietarioCarga>
+        </carga>
+        <transp>
+          <rntrc>987654321</rntrc>
+          <!-- TAC/PF: cpfTransportador -->
+          <cpfTransportador>55566677788</cpfTransportador>
+          <infTransportador>
+            <ide>
+              <tac>
+                <nomeCompleto>ROBERTO ALVES DA SILVA</nomeCompleto>
+                <nomeMae>LUCIA ALVES</nomeMae>
+                <dataNascimento>1982-07-14</dataNascimento>
+                <identidade>SP-9876543</identidade>
+              </tac>
+            </ide>
+            <endereco>
+              <UF>SP</UF>
+              <cidade>GUARULHOS</cidade>
+              <bairro>CENTRO</bairro>
+              <logradouro>RUA DAS PALMEIRAS</logradouro>
+              <numero>123</numero>
+              <CEP>07010100</CEP>
+            </endereco>
+            <telefone>11977665544</telefone>
+          </infTransportador>
+          <rota>
+            <rotaERP>ROTA-SP-BH</rotaERP>
+            <informacoes>
+              <nome>São Paulo - Belo Horizonte</nome>
+              <tipoRotaPadrao>1</tipoRotaPadrao>
+              <pontosParada>
+                <pontoParada>
+                  <codigoIBGE>3550308</codigoIBGE>
+                </pontoParada>
+                <pontoParada>
+                  <codigoIBGE>3106200</codigoIBGE>
+                </pontoParada>
+              </pontosParada>
+              <totalKm>590</totalKm>
+            </informacoes>
+          </rota>
+          <!-- gerPgtoFin=6: condutores obrigatórios (RN-05) -->
+          <condutores>
+            <condutor>
+              <cpf>55566677788</cpf>
+              <informacoes>
+                <nomeCompleto>ROBERTO ALVES DA SILVA</nomeCompleto>
+                <nomeMae>LUCIA ALVES</nomeMae>
+                <dataNascimento>1982-07-14</dataNascimento>
+                <identidade>SP-9876543</identidade>
+                <RNTRCTransportador>987654321</RNTRCTransportador>
+                <endereco>
+                  <UF>SP</UF>
+                  <cidade>GUARULHOS</cidade>
+                  <bairro>CENTRO</bairro>
+                  <logradouro>RUA DAS PALMEIRAS</logradouro>
+                  <numero>123</numero>
+                  <CEP>07010100</CEP>
+                </endereco>
+                <CNH>12345678901</CNH>
+                <telefone>11977665544</telefone>
+              </informacoes>
+            </condutor>
+          </condutores>
+          <veiculos>
+            <veiculo>
+              <placa>DEF2E34</placa>
+              <informacoes>
+                <modelo>MERCEDES-BENZ ATEGO 2430</modelo>
+                <tipo>1</tipo>
+                <RNTRCTransportador>987654321</RNTRCTransportador>
+                <qtdEixos>2</qtdEixos>
+              </informacoes>
+            </veiculo>
+          </veiculos>
+          <!-- gerPgtoFin=6: parcelamento + dadosBancarios com tipoPagamento=2 (PIX) -->
+          <valores>
+            <vlrFrete>3200.00</vlrFrete>
+            <despesas>
+              <vlrDespesas>0.00</vlrDespesas>
+              <descricao>NAO INFORMADO</descricao>
+            </despesas>
+            <parcelamento>
+              <informacoes>
+                <parcelas>
+                  <parcela>
+                    <nome>Adiantamento</nome>
+                    <tipoPgto>
+                      <manual>
+                        <dataPrevisao>2026-05-22</dataPrevisao>
+                      </manual>
+                    </tipoPgto>
+                    <valorAplicado>1200.00</valorAplicado>
+                  </parcela>
+                  <parcela>
+                    <nome>Saldo</nome>
+                    <tipoPgto>
+                      <manual>
+                        <dataPrevisao>2026-05-23</dataPrevisao>
+                      </manual>
+                    </tipoPgto>
+                    <valorAplicado>2000.00</valorAplicado>
+                  </parcela>
+                </parcelas>
+              </informacoes>
+            </parcelamento>
+            <retencoes>
+              <irrf>0.00</irrf>
+              <inss>0.00</inss>
+              <sestsenat>0.00</sestsenat>
+            </retencoes>
+            <tipoRateio>1</tipoRateio>
+            <vlrPedagio>0.00</vlrPedagio>
+            <tarifas>
+              <quantidadeTotal>0</quantidadeTotal>
+              <valorTotal>0.00</valorTotal>
+            </tarifas>
+            <dadosBancarios>
+              <chavePix>55566677788</chavePix>
+              <cpfCnpjFavorecido>55566677788</cpfCnpjFavorecido>
+              <tipoChave>1</tipoChave>
+              <tipoPagamento>2</tipoPagamento>
+            </dadosBancarios>
+          </valores>
+          <categoriaPedagio>0</categoriaPedagio>
+        </transp>
+      </infOT>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+          <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+          <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+          <Reference URI="">
+            <Transforms>
+              <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+            </Transforms>
+            <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+            <DigestValue/>
+          </Reference>
+        </SignedInfo>
+        <SignatureValue/>
+        <KeyInfo>
+          <X509Data>
+            <X509Certificate/>
+          </X509Data>
+        </KeyInfo>
+      </Signature>
+    </OT>
+  </operacoes>
+</loteOT_envio>

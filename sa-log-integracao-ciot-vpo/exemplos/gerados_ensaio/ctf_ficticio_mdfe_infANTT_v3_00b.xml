@@ -1,0 +1,52 @@
+<infANTT>
+  <RNTRC>12345678</RNTRC>
+  <infCIOT>
+    <CIOT>285477890347</CIOT>
+    <CNPJ>11444777000161</CNPJ>
+  </infCIOT>
+  <valePed>
+    <disp>
+      <CNPJForn>04088208000165</CNPJForn>
+      <CNPJPg>11444777000161</CNPJPg>
+      <nCompra>714398291354</nCompra>
+      <vValePed>157.89</vValePed>
+      <tpValePed>01</tpValePed>
+    </disp>
+    <categCombVeic>08</categCombVeic>
+  </valePed>
+  <infContratante>
+    <xNome>SA LOG TRANSPORTES E LOGISTICA LTDA</xNome>
+    <CNPJ>11444777000161</CNPJ>
+  </infContratante>
+  <infPag>
+    <xNome>JOSE CARLOS CAMINHONEIRO DA SILVA</xNome>
+    <CPF>52998224725</CPF>
+    <Comp>
+      <tpComp>01</tpComp>
+      <vComp>157.89</vComp>
+      <xComp>Vale Pedagio</xComp>
+    </Comp>
+    <Comp>
+      <tpComp>02</tpComp>
+      <vComp>176.00</vComp>
+      <xComp>Retencoes Legais (INSS/SEST/SENAT/IRRF)</xComp>
+    </Comp>
+    <Comp>
+      <tpComp>04</tpComp>
+      <vComp>5200.00</vComp>
+      <xComp>Valor Bruto do Frete</xComp>
+    </Comp>
+    <vContrato>5200.00</vContrato>
+    <indAltoDesemp>0</indAltoDesemp>
+    <indPag>1</indPag>
+    <vAdiant>2600.00</vAdiant>
+    <infPrazo>
+      <nParcela>001</nParcela>
+      <dVenc>2026-10-30</dVenc>
+      <vParcela>2424.00</vParcela>
+    </infPrazo>
+    <infBanc>
+      <PIX>529.982.247-25</PIX>
+    </infBanc>
+  </infPag>
+</infANTT>

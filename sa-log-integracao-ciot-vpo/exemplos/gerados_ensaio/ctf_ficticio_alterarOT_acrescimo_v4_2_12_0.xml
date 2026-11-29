@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alterarOT_envio xmlns="http://www.nddigital.com.br/nddcargo" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versao="4.2.12.0" token="TOKENHMG2026SALOGNDDCARG">
+  <OT>
+    <infOT>
+      <cnpj>11444777000161</cnpj>
+      <autorizacao>
+        <ciot>
+          <numero>285477890347</numero>
+          <ciotCodVerificador>7396</ciotCodVerificador>
+        </ciot>
+      </autorizacao>
+      <alteracoes>
+        <alteracao>
+          <financeiro>
+            <ajustaParc>
+              <nome>Saldo</nome>
+              <altValores>
+                <adicional>
+                  <valor>350.00</valor>
+                  <rubrica>3</rubrica>
+                </adicional>
+                <valorValidacao>2424.00</valorValidacao>
+              </altValores>
+            </ajustaParc>
+          </financeiro>
+          
+        </alteracao>
+      </alteracoes>
+      <motivo>Acrescimo de estadia/diaria no destino no valor de R$ 350,00.</motivo>
+    </infOT>
+    <ds:Signature/>
+  </OT>
+</alterarOT_envio>

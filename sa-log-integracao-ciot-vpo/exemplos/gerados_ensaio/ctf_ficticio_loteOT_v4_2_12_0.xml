@@ -1,0 +1,201 @@
+<loteOT_envio xmlns="http://www.nddigital.com.br/nddcargo" versao="4.2.12.0" token="TOKENHMG2026SALOGNDDCARG" tms="SA LOG TMS">
+  <operacoes>
+    <OT>
+      <infOT ID="9f22d7c4-4997-4281-b5e2-482ed1162a2c" gerPgtoFin="6" impAuto="2">
+        <ide>
+          <cnpj>11444777000161</cnpj>
+          <numero>20269901</numero>
+          <serie>1</serie>
+          <ptEmissor>SA LOG TRANSPORTES E LOGISTICA</ptEmissor>
+          <dtInicio>2026-10-25</dtInicio>
+          <dtFim>2026-10-28</dtFim>
+        </ide>
+        <carga>
+          <lotacao>
+            <codigoSH>1701</codigoSH>
+            <codigoTipoCarga>4</codigoTipoCarga>
+            <quantidade>32500.00</quantidade>
+            <indAltoDesempenho>0</indAltoDesempenho>
+            <indRetornoVazio>0</indRetornoVazio>
+            <composicaoVeicular>1</composicaoVeicular>
+            <remetente>
+              <cnpj>11444777000161</cnpj>
+              <nome>SA LOG TRANSPORTES E LOGISTICA LTDA</nome>
+              <endereco>
+                <UF>SP</UF>
+                <codigoMunicipio>3544004</codigoMunicipio>
+                <bairro>CENTRO</bairro>
+                <logradouro>RODOVIA</logradouro>
+                <numero>100</numero>
+                <CEP>13390000</CEP>
+              </endereco>
+            </remetente>
+            <destinatario>
+              <cnpj>33000167000101</cnpj>
+              <nome>CENTRO LOGISTICO RIO DE JANEIRO SA</nome>
+              <endereco>
+                <UF>RJ</UF>
+                <codigoMunicipio>3304557</codigoMunicipio>
+                <bairro>CENTRO</bairro>
+                <logradouro>AVENIDA</logradouro>
+                <numero>200</numero>
+                <CEP>20010000</CEP>
+              </endereco>
+            </destinatario>
+          </lotacao>
+          <proprietarioCarga>1</proprietarioCarga>
+        </carga>
+        <transp>
+          <rntrc>045678912</rntrc>
+          <cpfTransportador>52998224725</cpfTransportador>
+          <infTransportador>
+            <ide>
+              <tac>
+                <nomeCompleto>JOSE CARLOS CAMINHONEIRO DA SILVA</nomeCompleto>
+                <nomeMae>MARIA APARECIDA DA SILVA</nomeMae>
+                <dataNascimento>1978-05-14</dataNascimento>
+                <identidade>28455912X</identidade>
+              </tac>
+            </ide>
+            <endereco>
+              <UF>SP</UF>
+              <cidade>Rio das Pedras</cidade>
+              <bairro>CENTRO</bairro>
+              <logradouro>RUA PRINCIPAL</logradouro>
+              <numero>100</numero>
+              <CEP>01001000</CEP>
+            </endereco>
+            <telefone>19988776655</telefone>
+          </infTransportador>
+          <rota>
+            <rotaERP>ROTA-SP-RJ</rotaERP>
+            <informacoes>
+              <nome>Rio das Pedras - Rio de Janeiro</nome>
+              <tipoRotaPadrao>1</tipoRotaPadrao>
+              <pontosParada>
+                <pontoParada>
+                  <codigoIBGE>3544004</codigoIBGE>
+                  <tipoRotaEspecifico>1</tipoRotaEspecifico>
+                </pontoParada>
+                <pontoParada>
+                  <codigoIBGE>3304557</codigoIBGE>
+                  <tipoRotaEspecifico>1</tipoRotaEspecifico>
+                </pontoParada>
+              </pontosParada>
+              <totalKm>485</totalKm>
+            </informacoes>
+          </rota>
+          <condutores>
+            <condutor>
+              <cpf>52998224725</cpf>
+              <informacoes>
+                <nomeCompleto>JOSE CARLOS CAMINHONEIRO DA SILVA</nomeCompleto>
+                <nomeMae>MARIA APARECIDA DA SILVA</nomeMae>
+                <dataNascimento>1978-05-14</dataNascimento>
+                <identidade>28455912X</identidade>
+                <RNTRCTransportador>045678912</RNTRCTransportador>
+                <endereco>
+                  <UF>SP</UF>
+                  <cidade>Rio das Pedras</cidade>
+                  <bairro>CENTRO</bairro>
+                  <logradouro>RUA PRINCIPAL</logradouro>
+                  <numero>100</numero>
+                  <CEP>01001000</CEP>
+                </endereco>
+                <CNH>04588912344</CNH>
+                <telefone>11999999999</telefone>
+              </informacoes>
+            </condutor>
+          </condutores>
+          <veiculos>
+            <veiculo>
+              <placa>BRA2E19</placa>
+              <informacoes>
+                <modelo>Cavalo Mecânico 6x2</modelo>
+                <tipo>1</tipo>
+                <RNTRCTransportador>045678912</RNTRCTransportador>
+                <qtdEixos>3</qtdEixos>
+              </informacoes>
+            </veiculo>
+            <veiculo>
+              <placa>MER4C56</placa>
+              <informacoes>
+                <modelo>Carreta Sider 3 Eixos</modelo>
+                <tipo>2</tipo>
+                <RNTRCTransportador>045678912</RNTRCTransportador>
+                <qtdEixos>3</qtdEixos>
+              </informacoes>
+            </veiculo>
+          </veiculos>
+          <valores>
+            <vlrFrete>5200.00</vlrFrete>
+            <parcelamento>
+              <informacoes>
+                <parcelas>
+                  <parcela>
+                    <nome>Adiantamento</nome>
+                    <tipoPgto>
+                      <manual>
+                        <dataPrevisao>2026-10-25</dataPrevisao>
+                      </manual>
+                    </tipoPgto>
+                    <valorAplicado>2600.00</valorAplicado>
+                    <valorReal>2600.00</valorReal>
+                  </parcela>
+                  <parcela>
+                    <nome>Saldo</nome>
+                    <tipoPgto>
+                      <manual>
+                        <dataPrevisao>2026-10-28</dataPrevisao>
+                      </manual>
+                    </tipoPgto>
+                    <valorAplicado>2600.00</valorAplicado>
+                    <valorReal>2424.00</valorReal>
+                  </parcela>
+                </parcelas>
+              </informacoes>
+            </parcelamento>
+            <retencoes>
+              <irrf>35.60</irrf>
+              <inss>114.40</inss>
+              <sestsenat>26.00</sestsenat>
+            </retencoes>
+            <tipoRateio>1</tipoRateio>
+            <vlrPedagio>0.00</vlrPedagio>
+            <tarifas>
+              <quantidadeTotal>0</quantidadeTotal>
+              <valorTotal>0.00</valorTotal>
+            </tarifas>
+            <dadosBancarios>
+              <chavePix>52998224725</chavePix>
+              <cpfCnpjFavorecido>52998224725</cpfCnpjFavorecido>
+              <tipoChave>2</tipoChave>
+              <tipoPagamento>2</tipoPagamento>
+            </dadosBancarios>
+          </valores>
+          <categoriaPedagio>11</categoriaPedagio>
+        </transp>
+      </infOT>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+          <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+          <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+          <Reference URI="#9f22d7c4-4997-4281-b5e2-482ed1162a2c">
+            <Transforms>
+              <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+              <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+            </Transforms>
+            <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+            <DigestValue/>
+          </Reference>
+        </SignedInfo>
+        <SignatureValue/>
+        <KeyInfo>
+          <X509Data>
+            <X509Certificate/>
+          </X509Data>
+        </KeyInfo>
+      </Signature>
+    </OT>
+  </operacoes>
+</loteOT_envio>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cancelarOT_envio versao="4.2.12.0" token="TOKENHMG2026SALOGNDDCARG" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <infCancOT ID="740441aa-fd06-46c1-be33-3b8a32870a98">
+    <cnpj>11444777000161</cnpj>
+    <autorizacao>
+      <ciot>
+        <numero>285477890347</numero>
+        <ciotCodVerificador>7396</ciotCodVerificador>
+      </ciot>
+    </autorizacao>
+    <motivo>Cancelamento solicitado pelo contratante antes da saída do veículo.</motivo>
+  </infCancOT>
+  <ds:Signature/>
+</cancelarOT_envio>

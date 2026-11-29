@@ -1,0 +1,175 @@
+{
+  "emissaoLoteOtPost": {
+    "sucesso": true,
+    "guid": "a4a79902-86f9-47f4-8eeb-8806fc529484",
+    "codigo": "000",
+    "mensagem": "Lote recebido para processamento."
+  },
+  "emissaoLoteOtGetSucesso": {
+    "retornoLoteOT": [
+      {
+        "cnpj": "12345678000199",
+        "numero": "20260001",
+        "serie": "1",
+        "sucesso": true,
+        "erros": [],
+        "ciot": "884120993812",
+        "ciotCodVerificador": "4910",
+        "concluido": true
+      }
+    ]
+  },
+  "emissaoLoteOtGetRecusado": {
+    "retornoLoteOT": [
+      {
+        "cnpj": "12345678000199",
+        "numero": "20260001",
+        "serie": "1",
+        "sucesso": false,
+        "erros": [
+          {
+            "codigo": 291,
+            "mensagem": "Rejeição: O valor do frete informado é menor do que o valor mínimo de frete estabelecido."
+          }
+        ],
+        "ciot": "",
+        "ciotCodVerificador": "",
+        "concluido": true
+      }
+    ]
+  },
+  "consultarStatusParcelaGet": {
+    "cnpj": "12345678000199",
+    "ciot": 884120993812,
+    "ciotCodVerificador": "4910",
+    "nomeParcela": "Saldo",
+    "valor": 1509.00,
+    "status": "0",
+    "dataPagamento": "2026-10-25 15:00:00",
+    "mensagens": []
+  },
+  "pagarParcelaPostSucesso": {
+    "retornoLotePagamento": [
+      {
+        "cnpj": "12345678000199",
+        "numero": 884120993812,
+        "ciotCodVerificador": "4910",
+        "nomeParcela": "Adiantamento",
+        "sucesso": true,
+        "erros": []
+      }
+    ]
+  },
+  "pagarParcelaPostSemSaldo": {
+    "retornoLotePagamento": [
+      {
+        "cnpj": "12345678000199",
+        "numero": 884120993812,
+        "ciotCodVerificador": "4910",
+        "nomeParcela": "Saldo",
+        "sucesso": false,
+        "erros": [
+          {
+            "codigo": 400,
+            "mensagem": "Falha ao processar a operação: Sem saldo em conta de pagamento"
+          }
+        ]
+      }
+    ]
+  },
+  "encerrarOtPost": {
+    "sucesso": true,
+    "guid": "b5b80013-97fa-48e5-9ffc-9917ad630595",
+    "codigo": "000",
+    "mensagem": "Lote recebido para processamento."
+  },
+  "encerrarOtGet": {
+    "sucesso": true,
+    "erros": [
+      {
+        "codigo": 200,
+        "mensagem": "Processamento realizado com sucesso!"
+      }
+    ],
+    "protocoloEnce": "EN202610240001",
+    "concluido": true
+  },
+  "cancelarOtPost": {
+    "sucesso": true,
+    "guid": "c6c91124-08ab-49f6-a00d-aa28be741606",
+    "codigo": "000",
+    "mensagem": "Lote recebido para processamento."
+  },
+  "cancelarOtGet": {
+    "sucesso": true,
+    "erros": [
+      {
+        "codigo": 200,
+        "mensagem": "Processamento realizado com sucesso!"
+      }
+    ],
+    "protocoloCanc": "CA202610240002",
+    "concluido": true
+  },
+  "roteirizadorPost": {
+    "rotas": [
+      {
+        "distancia": {
+          "texto": "435 km",
+          "valor": 435
+        },
+        "duracao": {
+          "texto": "05:40:00",
+          "valor": 20400
+        },
+        "endereco_inicio": "rio das pedras, sp",
+        "endereco_fim": "rio de janeiro, rj",
+        "pedagios": [
+          {
+            "codigo_antt": "3501100001001",
+            "nome": "Praça Dutra Jacareí",
+            "tarifa": { "6": 93.60 },
+            "latitude": -23.305,
+            "longitude": -45.965,
+            "is_free_flow": 0
+          },
+          {
+            "codigo_antt": "3301100002002",
+            "nome": "Praça Dutra Seropédica",
+            "tarifa": { "6": 93.60 },
+            "latitude": -22.745,
+            "longitude": -43.705,
+            "is_free_flow": 0
+          }
+        ],
+        "ufs": ["SP", "RJ"],
+        "tabela_frete": 4890.50
+      }
+    ],
+    "locais": ["Rio das Pedras, SP", "Rio de Janeiro, RJ"]
+  },
+  "comprarVpoPost": {
+    "sucesso": true,
+    "guid": "d7da2235-19bc-40a7-b11e-bb39cf852717",
+    "codigo": "000",
+    "mensagem": "Lote recebido para processamento."
+  },
+  "comprarVpoGetSucesso": {
+    "valor": 187.20,
+    "numeroVP": 900123456789,
+    "codigoVerificadorVP": "7788",
+    "idANTT": "ANTT9001234567892026",
+    "sucesso": true,
+    "erros": []
+  },
+  "cancelarVpoPost": {
+    "sucesso": true,
+    "guid": "e8eb3346-20cd-41b8-c22f-cc40da963828",
+    "codigo": "000",
+    "mensagem": "Lote recebido para processamento."
+  },
+  "cancelarVpoGetSucesso": {
+    "sucesso": true,
+    "erros": []
+  }
+}

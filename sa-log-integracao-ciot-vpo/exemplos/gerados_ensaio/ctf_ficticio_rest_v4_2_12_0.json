@@ -1,0 +1,145 @@
+{
+  "ide": {
+    "tms": "SA LOG TMS",
+    "cnpj": "11444777000161",
+    "numero": "20269901",
+    "serie": "1",
+    "tipoOperacao": 1,
+    "ptEmissor": "SA LOG TRANSPORTES E LOGISTICA",
+    "dtInicio": "2026-10-25",
+    "dtFim": "2026-10-28",
+    "contrato": "CFR-2026-9901",
+    "gerPgtoFin": 6,
+    "altoDesempenho": false,
+    "retornoVazio": false,
+    "composicaoVeicular": true
+  },
+  "carga": {
+    "codigoSH": "1701",
+    "quantidade": 32500,
+    "CodigoTipoCarga": 4,
+    "distanciaPercorrida": 485,
+    "remetente": {
+      "cpfCnpj": "11444777000161",
+      "nome": "SA LOG TRANSPORTES E LOGISTICA LTDA",
+      "endereco": {
+        "UF": "SP",
+        "codigoMunicipio": "3544004",
+        "bairro": "Centro",
+        "logradouro": "Rodovia",
+        "numero": "100",
+        "CEP": "13390000"
+      }
+    },
+    "destinatario": {
+      "cpfCnpj": "33000167000101",
+      "nome": "CENTRO LOGISTICO RIO DE JANEIRO SA",
+      "endereco": {
+        "UF": "RJ",
+        "codigoMunicipio": "3304557",
+        "bairro": "Centro",
+        "logradouro": "Avenida",
+        "numero": "200",
+        "CEP": "20010000"
+      }
+    }
+  },
+  "transp": {
+    "rntrc": "045678912",
+    "cpfCnpj": "52998224725",
+    "cadastro": {
+      "nomeRazao": "JOSE CARLOS CAMINHONEIRO DA SILVA",
+      "telefone": "19988776655",
+      "tipo": 1,
+      "dadosPF": {
+        "identidade": "28455912X",
+        "nomeMae": "MARIA APARECIDA DA SILVA",
+        "dataNascimento": "1978-05-14"
+      },
+      "endereco": {
+        "UF": "SP",
+        "cidade": "Rio das Pedras",
+        "bairro": "Centro",
+        "logradouro": "Rua Principal",
+        "numero": "100",
+        "CEP": "13390000"
+      }
+    }
+  },
+  "condutores": [
+    {
+      "cpf": "52998224725",
+      "nomeCompleto": "JOSE CARLOS CAMINHONEIRO DA SILVA",
+      "RNTRCTransportador": "045678912",
+      "cpfCnpjTransportador": "52998224725"
+    }
+  ],
+  "veiculos": [
+    {
+      "placa": "BRA2E19",
+      "RNTRCTransportador": "045678912",
+      "eixos": 3,
+      "cadastro": {
+        "modelo": "Cavalo Mecânico 6x2",
+        "tipo": 1
+      }
+    },
+    {
+      "placa": "MER4C56",
+      "RNTRCTransportador": "045678912",
+      "eixos": 3,
+      "cadastro": {
+        "modelo": "Carreta Sider 3 Eixos",
+        "tipo": 2
+      }
+    }
+  ],
+  "rota": {
+    "municipios": [
+      {
+        "codigoIbge": 3544004
+      },
+      {
+        "codigoIbge": 3304557
+      }
+    ]
+  },
+  "valores": {
+    "vlrFrete": 5200,
+    "vlrPedagio": 0,
+    "tipoRateio": 1,
+    "parcelamento": {
+      "informacoes": {
+        "parcelas": [
+          {
+            "nome": "Adiantamento",
+            "tipoPgto": 1,
+            "finalidadeParcela": 1,
+            "dataPrevisao": "2026-10-25",
+            "valorAplicado": 2600,
+            "valorReal": 2600
+          },
+          {
+            "nome": "Saldo",
+            "tipoPgto": 2,
+            "finalidadeParcela": 2,
+            "dataPrevisao": "2026-10-28",
+            "valorAplicado": 2600,
+            "valorReal": 2424
+          }
+        ]
+      }
+    },
+    "retencoes": {
+      "irrf": 35.6,
+      "inss": 114.4,
+      "sestsenat": 26
+    },
+    "dadosBancarios": {
+      "tipoPagamento": 2,
+      "tipoChave": 2,
+      "chavePix": "52998224725",
+      "cpfCnpjFavorecido": "52998224725"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "declaracaoSucesso": {
+    "IdOperacaoTransporte": "884120993812",
+    "CodigoIdentificacaoOperacao": "884120993812",
+    "CodigoVerificador": "4910",
+    "Protocolo": "2026102400019988",
+    "Codigo": "110",
+    "Mensagem": "Dados inseridos com sucesso!",
+    "AvisoTransportador": "Em caso de irregularidades no pagamento do frete, contate a ANTT."
+  },
+  "declaracaoRecusadaPisoMinimo": {
+    "IdOperacaoTransporte": "884120993812",
+    "CodigoVerificador": "",
+    "Protocolo": "2026102400019989",
+    "Codigo": "291",
+    "Mensagem": "Rejeição: O valor do frete informado é menor do que o valor mínimo de frete estabelecido.",
+    "AvisoTransportador": ""
+  },
+  "consultarCiotSucesso": {
+    "CodigoIdentificacaoOperacao": "8841209938124910",
+    "Codigo": ["111"],
+    "Mensagem": ["Consulta realizada com sucesso!"]
+  },
+  "encerramentoSucesso": {
+    "CodigoIdentificacaoOperacao": "8841209938124910",
+    "DataEncerramento": "2026-10-25T18:30:00.000Z",
+    "Protocolo": "2026102500098877",
+    "Codigo": "110",
+    "Mensagem": "Dados inseridos com sucesso!"
+  },
+  "cancelamentoSucesso": {
+    "CodigoIdentificacaoOperacao": "8841209938124910",
+    "DataCancelamento": "2026-10-24T21:00:00.000Z",
+    "Protocolo": "2026102400054433",
+    "Codigo": "110",
+    "Mensagem": "Dados inseridos com sucesso!"
+  }
+}

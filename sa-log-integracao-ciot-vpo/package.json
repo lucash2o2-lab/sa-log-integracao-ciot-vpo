@@ -1,0 +1,26 @@
+{
+  "name": "sa-log-integracao-ciot-vpo",
+  "version": "1.0.0",
+  "description": "Módulo isolado de integração CIOT/PEF e Vale-Pedágio Obrigatório (VPO) para o SA LOG TMS (NDD Cargo SOAP v4.2.12.0, Agente TXT/XML, API REST e ANTT PEF v1.1)",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/simulado.test.js test/real_gravado.test.js test/homologacao_layouts_ndd_mdfe.test.js",
+    "ensaio": "node scripts/ensaio_completo_homologacao.js"
+  },
+  "keywords": [
+    "tms",
+    "sa-log",
+    "ciot",
+    "pef",
+    "vpo",
+    "vale-pedagio",
+    "nddcargo",
+    "antt",
+    "mdfe"
+  ],
+  "license": "UNLICENSED"
+}

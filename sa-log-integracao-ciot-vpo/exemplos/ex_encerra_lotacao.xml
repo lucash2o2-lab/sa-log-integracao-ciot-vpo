@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<encerrarOT_envio versao="4.2.12.0" token="TOKEN_24_CARACTERES_AQUI" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <infEnceOT ID="550e8400-e29b-41d4-a716-446655440000">
+    <cnpj>12345678000195</cnpj>
+    <autorizacao>
+      <ciot>
+        <numero>990000000123</numero>
+        <ciotCodVerificador>1234</ciotCodVerificador>
+      </ciot>
+    </autorizacao>
+    <encerramento>
+      <lotacao>
+        <!-- Peso da carga em KG: até 10 dígitos com 2 casas decimais -->
+        <qtdeCarga>18500.00</qtdeCarga>
+        <!-- financeiro é opcional; use comMF (com Módulo Financeiro) ou semMF -->
+        <financeiro>
+          <semMF>
+            <tarifas>
+              <quantidadeTotal>2</quantidadeTotal>
+              <valorTotal>350.00</valorTotal>
+            </tarifas>
+          </semMF>
+        </financeiro>
+      </lotacao>
+    </encerramento>
+  </infEnceOT>
+  <ds:Signature/>
+</encerrarOT_envio>
